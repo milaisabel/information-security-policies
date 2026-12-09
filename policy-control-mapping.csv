@@ -1,0 +1,29 @@
+
+Mapping ID,Document ID,Document Name,Policy Requirement,Related Risk ID,NIST CSF 2.0,ISO 27001 Annex A,CIS Control,Potential Audit Evidence
+PCM-001,POL-001,Information Security Policy,Establish cybersecurity governance,R-012,GV.PO,5.1,,Approved security policy
+PCM-002,POL-001,Information Security Policy,Assign security responsibilities,R-012,GV.RR,5.2,17,Responsibility matrix
+PCM-003,POL-001,Information Security Policy,Maintain cybersecurity risk register,All risks,GV.RM,,,Risk register and management review records
+PCM-004,POL-001,Information Security Policy,Assess third-party security risks,R-005,GV.SC,5.19,15,Supplier assessment reports
+PCM-005,POL-001,Information Security Policy,Manage security vulnerabilities,R-007,ID.RA,8.8,7,Vulnerability reports and remediation tickets
+PCM-006,POL-001,Information Security Policy,Monitor critical information systems,R-011,DE.CM,8.16,13,Monitoring configurations and security alerts
+PCM-007,POL-002,Acceptable Use Policy,Provide security awareness training,R-001,PR.AT,6.3,14,Training completion records
+PCM-008,POL-002,Acceptable Use Policy,Restrict unauthorized software,R-002,PR.PS,8.19,2,Approved software inventory
+PCM-009,POL-002,Acceptable Use Policy,Establish secure remote working requirements,R-006,PR.AA,6.7,6,Remote access configurations
+PCM-010,POL-003,Access Control Policy,Implement multi-factor authentication,R-006,PR.AA,8.5,6,MFA configuration and enrollment records
+PCM-011,POL-003,Access Control Policy,Apply least privilege,R-003,PR.AA,8.3,6,Access control matrix
+PCM-012,POL-003,Access Control Policy,Review access permissions,R-008,PR.AA,5.18,6,Access review records
+PCM-013,POL-003,Access Control Policy,Revoke unnecessary accounts,R-014,PR.AA,5.18,6,Account termination records
+PCM-014,POL-003,Access Control Policy,Restrict privileged access,R-006,PR.AA,8.2,5,Privileged account inventory
+PCM-015,PLN-001,Incident Response Plan,Establish incident response procedures,R-012,RS.MA,5.24,17,Incident response plan and exercise reports
+PCM-016,PLN-001,Incident Response Plan,Implement incident containment procedures,R-002,RS.MI,5.26,17,Incident containment records
+PCM-017,PLN-001,Incident Response Plan,Investigate and classify security incidents,R-011,DE.AE,5.25,17,Incident investigation records
+PCM-018,PLN-001,Incident Response Plan,Conduct post-incident reviews,R-012,ID.IM,5.27,17,Lessons learned reports
+PCM-019,POL-004,Data Protection Policy,Encrypt sensitive information,R-003,PR.DS,8.24,3,Encryption configurations
+PCM-020,POL-004,Data Protection Policy,Establish data retention requirements,R-013,PR.DS,8.10,3,Data retention schedule
+PCM-021,POL-004,Data Protection Policy,Classify sensitive information,R-003,ID.AM,5.12,3,Information classification register
+PCM-022,POL-004,Data Protection Policy,Protect personal information,R-013,GV.OC,5.34,3,Privacy documentation and processing records
+PCM-023,POL-005,Business Continuity Policy,Maintain secure backup arrangements,R-010,PR.DS,8.13,11,Backup configurations and completion logs
+PCM-024,POL-005,Business Continuity Policy,Test backup restoration,R-010,RC.RP,8.13,11,Restoration test reports
+PCM-025,POL-005,Business Continuity Policy,Establish recovery objectives,R-009,PR.IR,5.30,,Business Impact Analysis and recovery objectives
+PCM-026,POL-005,Business Continuity Policy,Assess third-party operational resilience,R-005,GV.SC,5.22,15,Supplier resilience assessment reports
+PCM-027,POL-005,Business Continuity Policy,Maintain disaster recovery procedures,R-002,RC.RP,5.30,11,Disaster recovery plans and exercise reports
